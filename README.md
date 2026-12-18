@@ -3,19 +3,23 @@
 <h1 align="center"><img src="media/mark.svg" alt="" width="30" height="30"> DrillSpark Viewer</h1>
 
 <p align="center">
-  <strong>AIエージェントの仕事を可視化する。</strong><br>
-  AIが書き出した手順を図で確認。抜けている工程を加えて、AIに返せます。
+  <strong>AIの仕事を、全体の流れから一つひとつの作業まで。</strong><br>
+  工程を開くと、詳しい手順が見えます。作業時間は図でも工程表でも記録できます。
 </p>
 
 <p align="center">
-  <strong><a href="https://jackasser.github.io/drillspark-viewer/agent-demo.mp4">▶ 27秒で見る</a></strong> · <a href="https://jackasser.github.io/drillspark-viewer/reply-draft.html">図を編集する</a> · <a href="AI.md">AIへの頼み方</a> · <a href="CONTRIBUTING.md">開発に参加</a>
+  <strong><a href="https://jackasser.github.io/drillspark-viewer/reply.html">3階層の図を試す</a></strong> · <a href="https://jackasser.github.io/drillspark-viewer/levels.mp4">▶ 22秒で見る</a> · <a href="AI.md">AIへの頼み方</a> · <a href="CONTRIBUTING.md">開発に参加</a>
 </p>
 
-<a href="https://jackasser.github.io/drillspark-viewer/agent-demo.mp4"><img width="100%" src="media/reply.png" alt="問い合わせ対応の図に、送信前の担当者確認を加える27秒の動画"></a>
+<a href="https://jackasser.github.io/drillspark-viewer/levels.mp4"><img width="100%" src="media/levels.png" alt="返信案を作る、注文を確認の順に開き、発送状況を確認した時間を8分と記録する動画"></a>
 
-## 動画と同じ図で試す
+## 返信のどこに時間がかかる？
 
-[AIが作った手順の例](https://jackasser.github.io/drillspark-viewer/reply-draft.html)では、返信案を作るとすぐに送信します。「お客様に送信」を選んで上の **＋** を押し、「担当者が確認」を追加してみてください。[修正後の図を見る](https://jackasser.github.io/drillspark-viewer/reply.html)
+1. [問い合わせ対応の図](https://jackasser.github.io/drillspark-viewer/reply.html)で、紫の **「返信案を作る」→「注文を確認」** の順に開きます。
+2. **「発送状況を確認」** をダブルクリックして、作業時間を3分から8分に変更。「反映する」を押すと、工程表にも8分と表示されます。
+3. **「HTMLで保存」** を押すと、3階層の図と記録した時間をまとめて持ち帰れます。
+
+[3階層のサンプルをダウンロード](https://jackasser.github.io/drillspark-viewer/reply.zip) · [送信前に人の確認を加える動画（27秒）](https://jackasser.github.io/drillspark-viewer/agent-demo.mp4)
 
 Claude、ChatGPT、Geminiなど、Mermaidを書けるAIに手順を `.mmd` で出してもらえば、自分の業務でも同じように図を編集してAIに返せます。
 

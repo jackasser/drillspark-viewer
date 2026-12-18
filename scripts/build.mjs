@@ -71,7 +71,15 @@ for (const lang of ['ja', 'en']) {
     for (const stage of ['draft', 'revised']) {
       const file = key + (stage === 'draft' ? '-draft' : '');
       const source = 'walkthrough/' + (english ? 'en/' : '') + (key === 'quote' ? stage : file) + '.mmd';
-      const pages = readProject([[file + '.mmd', readFileSync(source)]]);
+      const inputs = [['root.mmd', readFileSync(source)]];
+      if (file === 'reply') {
+        for (const id of ['draft', 'lookup']) {
+          const detail = 'walkthrough/' + (english ? 'en/' : '') + id + '-steps.mmd';
+          inputs.push([id + '.mmd', readFileSync(detail)]);
+        }
+      }
+      const pages = readProject(inputs);
+      if (file === 'reply') writeFileSync('dist/reply' + suffix + '.zip', archiveProject(pages));
       const title = name + (stage === 'draft' ? (english ? ' (draft)' : '（初稿）') : '');
       const demo = render(demoTemplate, {
         ...values, TITLE: title, NAME: encodeURIComponent(title),
@@ -89,12 +97,13 @@ for (const lang of ['ja', 'en']) {
 
 // Only ship the public documentation assets. Keep local drafts out of the source archive.
 const illustrations = [
-  'reply.png', 'tour.gif', 'tour-mobile.gif', 'ai-review.gif', 'ai-review.png', 'ai-mobile.png',
+  'levels.png', 'reply.png', 'tour.gif', 'tour-mobile.gif', 'ai-review.gif', 'ai-review.png', 'ai-mobile.png',
   'banner-light.png', 'demo-cover.png', 'local-workflow.png', 'mobile-diagram.png', 'mobile-table.png',
   'approval-export.png', 'inserted-step.png', 'edit-note.png', 'subflow.png', 'confirm-removal.png',
   'paste-and-insert.gif', 'work-details.gif', 'drill-down.gif', 'delete-and-undo.gif',
 ];
 const sources = ['LICENSE', 'NOTICE', 'README.md', 'README.en.md', 'GUIDE.md', 'GUIDE.en.md', 'LOCAL.en.md',
+  'walkthrough/draft-steps.mmd', 'walkthrough/lookup-steps.mmd', 'walkthrough/en/draft-steps.mmd', 'walkthrough/en/lookup-steps.mmd',
   'walkthrough/reply-draft.mmd', 'walkthrough/reply.mmd', 'walkthrough/en/reply-draft.mmd', 'walkthrough/en/reply.mmd',
   'AI.md', 'AI.en.md', 'walkthrough/draft.mmd', 'walkthrough/revised.mmd',
   'walkthrough/en/draft.mmd', 'walkthrough/en/revised.mmd',

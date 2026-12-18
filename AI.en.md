@@ -6,6 +6,18 @@
 
 Use Claude, ChatGPT, Gemini or another assistant that writes Mermaid flowcharts. Chat in your usual AI tool and review the diagram in DrillSpark Viewer. The editor does not send your files to an AI service.
 
+## Inspect the work inside a step
+
+[Open the example](https://jackasser.github.io/drillspark-viewer/en/reply.html) · [Watch the demo](https://jackasser.github.io/drillspark-viewer/en/levels.mp4) · [Download the Markdown ZIP](https://jackasser.github.io/drillspark-viewer/en/reply.zip)
+
+Open **Draft reply → Check order**. The sample splits the check into finding the order (1 min), checking shipping (3 min) and confirming the ETA (1 min). Record your own minutes in the diagram or table. These are manually entered example values.
+
+Give the ZIP to Claude Code or Codex after [setup](LOCAL.en.md) and try this request.
+
+> Use drillspark-local to read reply.zip. Open draft and then lookup. List the tasks in lookup by duration, longest first. Keep missing values separate from zero. Leave the original file intact.
+
+For a chat assistant, extract the ZIP and share the relevant Markdown files. A single Mermaid file represents one level. The ZIP keeps the links between levels.
+
 ## Who checks the reply before it goes out?
 
 Ask your agent for its plan before it acts.
@@ -16,7 +28,7 @@ Ask your agent for its plan before it acts.
 
 Choose **Save Markdown ZIP** and give the updated plan to your agent with the instruction “Wait for my approval before sending.” The diagram documents your instructions. Your agent or email system must enforce the approval step.
 
-[Download the draft](walkthrough/en/reply-draft.mmd) · [Download the revision](walkthrough/en/reply.mmd)
+[Download the draft](walkthrough/en/reply-draft.mmd) · [Revised top level only](walkthrough/en/reply.mmd)
 
 ## Example two — Quote approval
 

@@ -3,19 +3,23 @@
 <h1 align="center"><img src="media/mark.svg" alt="" width="30" height="30"> DrillSpark Viewer</h1>
 
 <p align="center">
-  <strong>See what your AI agent plans to do.</strong><br>
-  Check the steps, add a human review and give the revised plan back to your agent.
+  <strong>Explore your AI agent’s workflow, one step at a time.</strong><br>
+  Open a step to see its subtasks. Record time in the diagram or table.
 </p>
 
 <p align="center">
-  <strong><a href="https://jackasser.github.io/drillspark-viewer/en/reply-draft.html">Edit the example</a></strong> · <a href="AI.en.md">Try the prompts</a> · <a href="CONTRIBUTING.en.md">Contribute</a>
+  <strong><a href="https://jackasser.github.io/drillspark-viewer/en/reply.html">Try three levels</a></strong> · <a href="https://jackasser.github.io/drillspark-viewer/en/levels.mp4">Watch the 22s demo</a> · <a href="AI.en.md">AI prompts</a> · <a href="CONTRIBUTING.en.md">Contribute</a>
 </p>
 
-<a href="https://jackasser.github.io/drillspark-viewer/en/reply-draft.html"><img width="100%" src="media/en/reply.png" alt="A human checks the draft before the agent sends a customer reply."></a>
+<a href="https://jackasser.github.io/drillspark-viewer/en/levels.mp4"><img width="100%" src="media/en/levels.png" alt="Follow Draft reply to Check order, then record 8 minutes for Check shipping."></a>
 
-## Try a customer reply
+## Where does the time go?
 
-[Open the agent’s draft](https://jackasser.github.io/drillspark-viewer/en/reply-draft.html). It goes straight from **Draft reply** to **Send reply**. Select **Send reply** and use the **+** above it to insert **Human review**. [See the revised plan](https://jackasser.github.io/drillspark-viewer/en/reply.html).
+1. [Open the customer reply workflow](https://jackasser.github.io/drillspark-viewer/en/reply.html) and select **Draft reply**, then **Check order**.
+2. Double-click **Check shipping**, change the time from 3 to 8 minutes and apply the change. The same value appears in the table.
+3. Choose **Save as HTML** to keep all three levels and your edits in one file.
+
+[Download the three-level example](https://jackasser.github.io/drillspark-viewer/en/reply.zip) · [Try adding a human review](https://jackasser.github.io/drillspark-viewer/en/reply-draft.html)
 
 Ask Claude, ChatGPT, Gemini or any assistant that writes Mermaid to describe its steps in a `.mmd` file. Open it in the editor, make changes and share the updated file with your assistant.
 
