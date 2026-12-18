@@ -128,9 +128,29 @@ test('English documentation opens the matching offline example and guide', async
   assert.equal(await page.inputValue('[data-row=quote] .step-field'), 'Draft quote');
   assert.equal(await page.inputValue('[data-row=quote] .group-field'), 'Sales');
   assert.equal(await page.getAttribute('#save', 'aria-label'), 'Save as HTML');
-  assert.match(await page.getAttribute('#info [data-key=localGuide]', 'href'), /\/LOCAL\.en\.md$/);
+  assert.match(await page.getAttribute('#info [data-key=localGuide]', 'href'), /\/AI\.en\.md$/);
   assert.match(await page.getAttribute('#info [data-key=webViewer]', 'href'), /\/en\/$/);
   await page.click('#diagram .node[data-id=approval]');
   await page.waitForSelector('#diagram .node[data-id=exception]');
   assert.equal(await page.inputValue('[data-row=exception] .step-field'), 'Exception');
+});
+
+test('the AI walkthrough opens editable draft and revision files in both languages', async t => {
+  const browser = await chromium.launch();
+  t.after(() => browser.close());
+  const page = await browser.newPage({ offline: true, viewport: { width: 1330, height: 820 } });
+  page.setDefaultTimeout(5000);
+  for (const lang of ['ja', 'en']) {
+    const en = lang === 'en';
+    for (const draft of [true, false]) {
+      const filename = 'quote' + (draft ? '-draft' : '') + (en ? '-en' : '') + '.html';
+      await page.goto(url('dist/' + filename));
+      await page.waitForSelector('#diagram .node[data-id=review]');
+      assert.equal(await page.getAttribute('html', 'lang'), lang);
+      assert.equal(await page.locator('#diagram .node').count(), 3);
+      assert.equal((await page.textContent('#diagram')).includes(en ? 'Needs changes' : '差し戻し'), !draft);
+      assert.equal(await page.inputValue('[data-row=draft] .step-field'), en ? 'Draft quote' : '見積を作成');
+      assert.equal(await page.isEditable('[data-row=send] .step-field'), true);
+    }
+  }
 });

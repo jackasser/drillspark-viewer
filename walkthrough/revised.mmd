@@ -1,0 +1,4 @@
+flowchart LR
+  draft["見積を作成"] --> review{"上司が承認？"}
+  review -->|承認| send["顧客に送付"]
+  review -->|差し戻し| draft

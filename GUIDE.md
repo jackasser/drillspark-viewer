@@ -2,9 +2,13 @@
 
 # DrillSpark Viewer 操作ガイド
 
-[トップ](README.md) · [エディタを開く](https://jackasser.github.io/drillspark-viewer/) · [動画を再生](https://jackasser.github.io/drillspark-viewer/demo.mp4)（日本語字幕・音声なし） · [受注サンプルのZIP](https://github.com/jackasser/drillspark-viewer/releases/latest/download/sample.zip) · [AI連携](LOCAL.md)
+[トップ](README.md) · [エディタを開く](https://jackasser.github.io/drillspark-viewer/) · [動画を再生](https://jackasser.github.io/drillspark-viewer/demo.mp4)（日本語字幕・音声なし） · [受注サンプルのZIP](https://github.com/jackasser/drillspark-viewer/releases/latest/download/sample.zip) · [AIと作る](AI.md)
 
 登録やAPIキーは不要です。ファイルの処理はブラウザ内で行います。言語ボタンで操作画面を切り替えても、入力済みの工程名や備考は変わりません。
+
+## AIと作った図を開く
+
+[見積承認の例](AI.md)でAIに作ってもらった `.mmd` ファイルを画面にドロップします。図で分岐や戻り先を確認し、時間や備考を追加できます。手元のファイルを直接編集する場合は[Claude Code・Codexの設定](LOCAL.md)をご覧ください。
 
 ## 動画と同じフローを作る
 

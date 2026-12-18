@@ -2,9 +2,13 @@
 
 # DrillSpark Viewer guide
 
-[Home](README.en.md) · [Open the editor](https://jackasser.github.io/drillspark-viewer/en/) · [Watch the silent demo with English captions](https://jackasser.github.io/drillspark-viewer/en/demo.mp4) · [Sample ZIP](https://github.com/jackasser/drillspark-viewer/releases/download/v0.8.0/sample-en.zip) · [AI tools](LOCAL.en.md)
+[Home](README.en.md) · [Open the editor](https://jackasser.github.io/drillspark-viewer/en/) · [Watch the silent demo with English captions](https://jackasser.github.io/drillspark-viewer/en/demo.mp4) · [Sample ZIP](https://github.com/jackasser/drillspark-viewer/releases/download/v0.8.0/sample-en.zip) · [Build with AI](AI.en.md)
 
 Edit a flowchart in your browser without an account, server or API key. Switching the interface language preserves your own labels and notes.
+
+## Open a diagram from your AI
+
+Drop the `.mmd` file from the [quote approval walkthrough](AI.en.md) into the editor. Check each branch and return path, then add time estimates or notes. To edit files directly, [set up Claude Code or Codex](LOCAL.en.md).
 
 ## Follow the demo
 

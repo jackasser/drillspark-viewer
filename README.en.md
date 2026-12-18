@@ -3,34 +3,37 @@
 <h1 align="center"><img src="media/mark.svg" alt="" width="30" height="30"> DrillSpark Viewer</h1>
 
 <p align="center">
-  <strong>From spreadsheet to flowchart.</strong><br>
-  Edit either view. Share one HTML file.
+  <strong>Build workflows with your AI of choice.</strong><br>
+  Describe the work, review the diagram and ask your AI to fill in the gaps.
 </p>
 
 <p align="center">
-  <strong><a href="https://jackasser.github.io/drillspark-viewer/en/">Try the editor</a></strong> · <a href="https://jackasser.github.io/drillspark-viewer/en/demo.mp4">31s demo</a> · <a href="CONTRIBUTING.en.md">Contribute</a>
+  <strong><a href="AI.en.md">Try it with AI</a></strong> · <a href="https://jackasser.github.io/drillspark-viewer/en/quote.html">Edit the example</a> · <a href="CONTRIBUTING.en.md">Contribute</a>
 </p>
 
-<a href="https://jackasser.github.io/drillspark-viewer/en/">
+<a href="https://jackasser.github.io/drillspark-viewer/en/quote.html">
   <picture>
-    <source media="(prefers-reduced-motion: reduce)" srcset="media/en/inserted-step.png">
-    <source media="(max-width: 600px)" srcset="media/en/tour-mobile.gif">
-    <img width="100%" src="media/en/tour.gif" alt="Add a price check, record time and cost, then edit a note without leaving the diagram.">
+    <source media="(max-width: 600px)" srcset="media/en/ai-mobile.png">
+    <source media="(prefers-reduced-motion: reduce)" srcset="media/en/ai-review.png">
+    <img width="100%" src="media/en/ai-review.gif" alt="A quote goes to a manager for approval. A follow-up request adds a path back to the draft if the manager asks for changes.">
   </picture>
 </a>
 
-## Try your own workflow
+## Ask your AI for a first draft
 
-Copy these rows, open a [blank flow](https://jackasser.github.io/drillspark-viewer/en/#blank) and paste into the first step. The editor connects the steps and groups them by department.
+> We draft a quote, get our manager’s approval and send it to the customer. Turn that into a Mermaid flowchart. Return only the code I can save as `quote.mmd`.
 
-```text
-Draft quote	Sales
-Send quote	Sales
-Log order	Operations
-Ship order	Operations
-```
+**Claude, ChatGPT, Gemini** or any assistant that writes Mermaid can draft the diagram. Save the code as `quote.mmd` and [open it in the editor](https://jackasser.github.io/drillspark-viewer/en/). What if the manager asks for changes? Ask in the same chat for a path back to the draft.
 
-Select **Send quote** and use the **+** above it to insert **Check price**. The new step appears in the table. Choose **Save as HTML** to keep editing offline. Before sharing, check all subflows and notes.
+**Claude Code and Codex** can edit local files through MCP or the CLI and export an HTML file for review.
+
+[Prompts and before-and-after files](AI.en.md) · [Set up Claude Code or Codex](LOCAL.en.md)
+
+## Edit the details and share
+
+Use **+** to insert a step. Change time estimates and notes in the diagram or the table. Choose **Save as HTML** to give your team a single file they can edit offline.
+
+[Watch the 31-second editing demo](https://jackasser.github.io/drillspark-viewer/en/demo.mp4) · [Editor guide](GUIDE.en.md)
 
 ## Contributors welcome
 
@@ -43,8 +46,6 @@ A short report about a confusing step helps. [Tell us where you got stuck](https
 
 ## Resources
 
-- [Editor guide](GUIDE.en.md) for subflows, branches, shortcuts and exporting images
-- [Claude Code and Codex](LOCAL.en.md) for editing files with the CLI or MCP
 - [Download the offline editor](https://github.com/jackasser/drillspark-viewer/releases/download/v0.8.0/DrillSpark-Viewer-en.html) · [Releases](https://github.com/jackasser/drillspark-viewer/releases) · [DrillSpark](https://drillspark.io/en)
 
 [Apache 2.0](LICENSE) · [Third-party notices](NOTICE)

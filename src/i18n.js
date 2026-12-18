@@ -1,8 +1,8 @@
 const strings = {
-  localGuide: ['AI連携の手順', 'Local tools guide'],
+  localGuide: ['AIと業務フローを作る手順', 'Build a workflow with AI'],
   localTools: [
-    'Claude CodeやCodexと図を受け渡すには、Markdown ZIPを保存し、ローカルの作業フォルダに置きます。編集後のZIPは「ファイルを開く」で読み込みます。',
-    'To work with Claude Code or Codex, save a Markdown ZIP to the local workspace. Use Open files to load the edited ZIP.'
+    'AIが書いたMermaidのフローチャートを .mmd で保存し、「ファイルを開く」で読み込みます。Claude CodeやCodexとは「Markdown ZIPを保存」で手元のファイルを受け渡せます。',
+    'Save a Mermaid flowchart from your AI as an .mmd file and choose Open files. Use Save Markdown ZIP to share a local copy with Claude Code or Codex.'
   ],
   official: ['DrillSpark 本体', 'DrillSpark'], webViewer: ['Web版', 'Web editor'],
   deleteStep: ['工程を削除', 'Delete step'], removeTitle: ['この工程を削除しますか？', 'Delete this step?'],

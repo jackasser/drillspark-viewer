@@ -2,7 +2,7 @@
 
 # Edit local workflows with Claude Code and Codex
 
-[Home](README.en.md) · [Editor guide](GUIDE.en.md)
+[Home](README.en.md) · [Editor guide](GUIDE.en.md) · [Start with a chat assistant](AI.en.md)
 
 The CLI, MCP server and viewer use the same editing logic. Exchange projects with the browser as Markdown ZIP files. No DrillSpark account or API key is required.
 

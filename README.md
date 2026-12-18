@@ -3,34 +3,37 @@
 <h1 align="center"><img src="media/mark.svg" alt="" width="30" height="30"> DrillSpark Viewer</h1>
 
 <p align="center">
-  <strong>工程表を貼り付けて、業務フロー図を作成。</strong><br>
-  表と図で編集し、HTMLひとつで共有。
+  <strong>いつものAIと、業務フローをつくる。</strong><br>
+  仕事の流れを伝えて、図で確認。気づいたことをAIと一緒に直せます。
 </p>
 
 <p align="center">
-  <strong><a href="https://jackasser.github.io/drillspark-viewer/">サンプルを試す</a></strong> · <a href="https://jackasser.github.io/drillspark-viewer/demo.mp4">31秒の動画</a> · <a href="CONTRIBUTING.md">開発に参加</a>
+  <strong><a href="AI.md">AIと試す</a></strong> · <a href="https://jackasser.github.io/drillspark-viewer/quote.html">図を編集する</a> · <a href="CONTRIBUTING.md">開発に参加</a>
 </p>
 
-<a href="https://jackasser.github.io/drillspark-viewer/">
+<a href="https://jackasser.github.io/drillspark-viewer/quote.html">
   <picture>
-    <source media="(prefers-reduced-motion: reduce)" srcset="media/inserted-step.png">
-    <source media="(max-width: 600px)" srcset="media/tour-mobile.gif">
-    <img width="100%" src="media/tour.gif" alt="図から単価確認を追加し、工程表で作業時間とコストを入力して、図から備考を加える様子">
+    <source media="(max-width: 600px)" srcset="media/ai-mobile.png">
+    <source media="(prefers-reduced-motion: reduce)" srcset="media/ai-review.png">
+    <img width="100%" src="media/ai-review.gif" alt="上司の承認後に見積を送る図をAIと作り、差し戻されたら見積作成に戻る矢印を追加する例">
   </picture>
 </a>
 
-## 自分の業務で試す
+## いつものAIに頼んでみる
 
-次の4行をコピーして、[新規フロー](https://jackasser.github.io/drillspark-viewer/#blank)の最初の工程名に貼り付けます。工程が順につながり、部署ごとに色分けされます。
+> 見積を作り、上司の承認後に顧客へ送ります。この流れをMermaidのフローチャートにして、`quote.mmd` に保存できるコードだけを返してください。
 
-```text
-見積を作成	営業部
-見積書を送付	営業部
-受注を登録	業務部
-出荷を手配	業務部
-```
+Claude、ChatGPT、Geminiなど、**Mermaidを書けるAI** なら、返ってきたコードを `quote.mmd` に保存して[エディタ](https://jackasser.github.io/drillspark-viewer/)で開けます。図を見て「差し戻されたら？」と気づいたら、同じ会話で修正を頼んでみてください。
 
-図の「見積書を送付」を選び、上の **＋** で「単価を確認」を挿入すると、表にも行が増えます。**「HTMLで保存」** を押せば、オフラインでも編集を続けられます。共有前に子フローと備考も確認してください。
+**Claude CodeやCodex** なら、MCPやCLIで手元のファイルを直接編集し、確認用のHTMLまで作れます。
+
+[依頼文と修正前後のサンプル](AI.md) · [Claude Code・Codexの設定](LOCAL.md)
+
+## 自分で直して、チームに渡す
+
+図の **＋** で工程を追加。作業時間や備考は、図と工程表のどちらからでも編集できます。**「HTMLで保存」** で、受け取った人もオフラインで編集できるファイルを作れます。
+
+[31秒で見る表と図の編集](https://jackasser.github.io/drillspark-viewer/demo.mp4) · [操作ガイド](GUIDE.md)
 
 ## コントリビューター募集中
 
@@ -43,8 +46,6 @@
 
 ## 関連リンク
 
-- [操作ガイド](GUIDE.md)　子フロー、分岐、ショートカット、画像の保存
-- [Claude Code・Codexとの連携](LOCAL.md)　手元のファイルをCLIやMCPで編集
 - [オフライン版](https://github.com/jackasser/drillspark-viewer/releases/latest/download/DrillSpark-Viewer.html) · [リリース一覧](https://github.com/jackasser/drillspark-viewer/releases) · [DrillSpark 本体](https://drillspark.io/ja)
 
 [Apache-2.0 ライセンス](LICENSE) · [第三者ライセンスの表示](NOTICE)

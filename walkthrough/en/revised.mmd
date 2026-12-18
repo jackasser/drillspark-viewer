@@ -1,0 +1,4 @@
+flowchart LR
+  draft["Draft quote"] --> review{"Approved?"}
+  review -->|Yes| send["Send to customer"]
+  review -->|Needs changes| draft

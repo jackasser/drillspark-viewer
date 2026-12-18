@@ -2,7 +2,7 @@ import { build } from 'esbuild';
 import { createHash } from 'node:crypto';
 import { mkdirSync, readdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { zipSync } from 'fflate';
-import { readProject } from '../src/project.js';
+import { archiveProject, readProject } from '../src/project.js';
 
 const read = path => readFileSync(path, 'utf8').replace(/\r\n/g, '\n');
 const pkg = JSON.parse(read('package.json'));
@@ -55,15 +55,30 @@ for (const lang of ['ja', 'en']) {
     LANG: lang,
     TITLE: english ? 'Workflow editor' : '業務フローエディタ',
     DESCRIPTION: english
-      ? 'Create a hierarchical flowchart from a table. Edit it in your browser and share an editable HTML file. No account required.'
-      : '工程表に入力して、階層のある業務フロー図を作成。登録不要で、図はブラウザ内で編集し、再編集できるHTMLとして保存できます。',
-    GUIDE: english ? 'LOCAL.en.md' : 'LOCAL.md',
+      ? 'Build workflows with your AI of choice. Review Mermaid flowcharts, edit steps in a diagram or table, and share one editable HTML file.'
+      : 'いつものAIと業務フローを作成。AIが書いたMermaidを開き、図や工程表で編集して、HTMLひとつで共有できます。',
+    GUIDE: english ? 'AI.en.md' : 'AI.md',
     SITE: english ? 'en/' : '',
   };
-  const page = template.replace(/__([A-Z]+)__/g, (_, key) => {
-    if (!Object.hasOwn(values, key)) throw Error('Unknown template field ' + key);
-    return values[key];
+  const render = (source, fields) => source.replace(/__([A-Z]+)__/g, (_, key) => {
+    if (!Object.hasOwn(fields, key)) throw Error('Unknown template field ' + key);
+    return fields[key];
   });
+  const page = render(template, values);
+  // Use named, self-contained documents so examples never load the web editor's drafts.
+  const demoTemplate = template.replace('<meta name="project"', '<meta name="project" data-name="__NAME__"');
+  for (const stage of ['draft', 'revised']) {
+    const source = 'walkthrough/' + (english ? 'en/' : '') + stage + '.mmd';
+    const pages = readProject([['quote.mmd', readFileSync(source)]]);
+    const name = english ? 'Quote approval' : '見積承認';
+    const title = name + (stage === 'draft' ? (english ? ' (draft)' : '（初稿）') : '');
+    const demo = render(demoTemplate, {
+      ...values, TITLE: title, NAME: encodeURIComponent(title),
+      PROJECT: Buffer.from(archiveProject(pages)).toString('base64'),
+    });
+    const path = 'dist/quote' + (stage === 'draft' ? '-draft' : '') + suffix + '.html';
+    writeFileSync(path, demo);
+  }
   const filename = product + suffix + '.html';
   writeFileSync('dist/' + filename, page);
   writeFileSync('dist/sample' + suffix + '.zip', zip);
@@ -72,12 +87,14 @@ for (const lang of ['ja', 'en']) {
 
 // Only ship the public documentation assets. Keep local drafts out of the source archive.
 const illustrations = [
-  'tour.gif', 'tour-mobile.gif',
+  'tour.gif', 'tour-mobile.gif', 'ai-review.gif', 'ai-review.png', 'ai-mobile.png',
   'banner-light.png', 'demo-cover.png', 'local-workflow.png', 'mobile-diagram.png', 'mobile-table.png',
   'approval-export.png', 'inserted-step.png', 'edit-note.png', 'subflow.png', 'confirm-removal.png',
   'paste-and-insert.gif', 'work-details.gif', 'drill-down.gif', 'delete-and-undo.gif',
 ];
 const sources = ['LICENSE', 'NOTICE', 'README.md', 'README.en.md', 'GUIDE.md', 'GUIDE.en.md', 'LOCAL.en.md',
+  'AI.md', 'AI.en.md', 'walkthrough/draft.mmd', 'walkthrough/revised.mmd',
+  'walkthrough/en/draft.mmd', 'walkthrough/en/revised.mmd',
   'CONTRIBUTING.md', 'CONTRIBUTING.en.md', 'media/mark.svg',
   '.github/ISSUE_TEMPLATE/feedback-ja.yml', '.github/ISSUE_TEMPLATE/feedback-en.yml',
   'preview.png', 'media/en/preview.png', '.gitignore', 'package.json', 'package-lock.json',

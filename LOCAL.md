@@ -2,7 +2,7 @@
 
 # Claude Code・Codexとローカルの業務フローを編集する
 
-[トップ](README.md) · [操作ガイド](GUIDE.md)
+[トップ](README.md) · [操作ガイド](GUIDE.md) · [チャットでAIと作る](AI.md)
 
 CLI、MCPサーバー、ビューアは同じ工程の編集処理を使います。作業用データは Markdown ZIP です。ブラウザで開いた図とはファイルで受け渡します。DrillSpark本体のログインやAPIキーは不要です。
 
