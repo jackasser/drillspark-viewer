@@ -1,16 +1,36 @@
 <p align="right"><a href="AI.md">日本語</a></p>
 
-# Build a quote approval workflow with your AI
+# Review and refine workflows with your AI
 
 [Home](README.en.md) · [Open the editor](https://jackasser.github.io/drillspark-viewer/en/) · [Set up Claude Code or Codex](LOCAL.en.md)
 
 Use Claude, ChatGPT, Gemini or another assistant that writes Mermaid flowcharts. Chat in your usual AI tool and review the diagram in DrillSpark Viewer. The editor does not send your files to an AI service.
 
+## Who checks the reply before it goes out?
+
+Ask your agent for its plan before it acts.
+
+> Don’t send anything yet. Show how you would handle this customer inquiry. Save your steps as a Mermaid flowchart in `reply.mmd`.
+
+[Open the draft](https://jackasser.github.io/drillspark-viewer/en/reply-draft.html) and select **Send reply**. Use the **+** above it to add **Human review**. [Compare the revised plan](https://jackasser.github.io/drillspark-viewer/en/reply.html).
+
+Choose **Save Markdown ZIP** and give the updated plan to your agent with the instruction “Wait for my approval before sending.” The diagram documents your instructions. Your agent or email system must enforce the approval step.
+
+[Download the draft](walkthrough/en/reply-draft.mmd) · [Download the revision](walkthrough/en/reply.mmd)
+
+## Example two — Quote approval
+
+<picture>
+  <source media="(max-width: 600px)" srcset="media/en/ai-mobile.png">
+  <source media="(prefers-reduced-motion: reduce)" srcset="media/en/ai-review.png">
+  <img width="100%" src="media/en/ai-review.gif" alt="Adding a path back to the draft">
+</picture>
+
 **[Open the draft](https://jackasser.github.io/drillspark-viewer/en/quote-draft.html) → [Open the revised diagram](https://jackasser.github.io/drillspark-viewer/en/quote.html)**
 
 Both examples are editable in the browser. You can also download [draft.mmd](walkthrough/en/draft.mmd) and [revised.mmd](walkthrough/en/revised.mmd).
 
-## 1. Describe the work
+### 1. Describe the work
 
 Copy this prompt into your chat.
 
@@ -23,7 +43,7 @@ Return only the code for an .mmd file, without explanations or code fences.
 
 Save the lines starting with `flowchart LR` as a UTF-8 plain text file called `quote.mmd`. Choose **Open files** in the [editor](https://jackasser.github.io/drillspark-viewer/en/) and select it.
 
-## 2. Look for a missing path
+### 2. Look for a missing path
 
 Where does the quote go if the manager requests changes? If the draft leaves this out, ask in the same chat.
 
@@ -35,9 +55,8 @@ Keep the step IDs. Return the full revised Mermaid code.
 
 Save the reply as `quote-v2.mmd` and open it. Follow the **Needs changes** arrow back to **Draft quote**. Only approved quotes should reach the customer.
 
-![The manager can approve the quote for delivery or return it to the draft stage.](media/en/ai-review.png)
 
-## 3. Bring your own edits back into the conversation
+### 3. Bring your own edits back into the conversation
 
 - Edit time estimates or notes in the diagram or table, then choose **Save Markdown ZIP**.
 - For this example, extract `root.md` from the ZIP. Review the contents and include the relevant parts in your next request. Each subflow in a larger project has its own file.

@@ -67,17 +67,19 @@ for (const lang of ['ja', 'en']) {
   const page = render(template, values);
   // Use named, self-contained documents so examples never load the web editor's drafts.
   const demoTemplate = template.replace('<meta name="project"', '<meta name="project" data-name="__NAME__"');
-  for (const stage of ['draft', 'revised']) {
-    const source = 'walkthrough/' + (english ? 'en/' : '') + stage + '.mmd';
-    const pages = readProject([['quote.mmd', readFileSync(source)]]);
-    const name = english ? 'Quote approval' : '見積承認';
-    const title = name + (stage === 'draft' ? (english ? ' (draft)' : '（初稿）') : '');
-    const demo = render(demoTemplate, {
-      ...values, TITLE: title, NAME: encodeURIComponent(title),
-      PROJECT: Buffer.from(archiveProject(pages)).toString('base64'),
-    });
-    const path = 'dist/quote' + (stage === 'draft' ? '-draft' : '') + suffix + '.html';
-    writeFileSync(path, demo);
+  for (const [key, name] of [['quote', english ? 'Quote approval' : '見積承認'], ['reply', english ? 'Customer reply' : '問い合わせ対応']]) {
+    for (const stage of ['draft', 'revised']) {
+      const file = key + (stage === 'draft' ? '-draft' : '');
+      const source = 'walkthrough/' + (english ? 'en/' : '') + (key === 'quote' ? stage : file) + '.mmd';
+      const pages = readProject([[file + '.mmd', readFileSync(source)]]);
+      const title = name + (stage === 'draft' ? (english ? ' (draft)' : '（初稿）') : '');
+      const demo = render(demoTemplate, {
+        ...values, TITLE: title, NAME: encodeURIComponent(title),
+        PROJECT: Buffer.from(archiveProject(pages)).toString('base64'),
+      });
+      const path = 'dist/' + file + suffix + '.html';
+      writeFileSync(path, demo);
+    }
   }
   const filename = product + suffix + '.html';
   writeFileSync('dist/' + filename, page);
@@ -87,12 +89,13 @@ for (const lang of ['ja', 'en']) {
 
 // Only ship the public documentation assets. Keep local drafts out of the source archive.
 const illustrations = [
-  'tour.gif', 'tour-mobile.gif', 'ai-review.gif', 'ai-review.png', 'ai-mobile.png',
+  'reply.png', 'tour.gif', 'tour-mobile.gif', 'ai-review.gif', 'ai-review.png', 'ai-mobile.png',
   'banner-light.png', 'demo-cover.png', 'local-workflow.png', 'mobile-diagram.png', 'mobile-table.png',
   'approval-export.png', 'inserted-step.png', 'edit-note.png', 'subflow.png', 'confirm-removal.png',
   'paste-and-insert.gif', 'work-details.gif', 'drill-down.gif', 'delete-and-undo.gif',
 ];
 const sources = ['LICENSE', 'NOTICE', 'README.md', 'README.en.md', 'GUIDE.md', 'GUIDE.en.md', 'LOCAL.en.md',
+  'walkthrough/reply-draft.mmd', 'walkthrough/reply.mmd', 'walkthrough/en/reply-draft.mmd', 'walkthrough/en/reply.mmd',
   'AI.md', 'AI.en.md', 'walkthrough/draft.mmd', 'walkthrough/revised.mmd',
   'walkthrough/en/draft.mmd', 'walkthrough/en/revised.mmd',
   'CONTRIBUTING.md', 'CONTRIBUTING.en.md', 'media/mark.svg',

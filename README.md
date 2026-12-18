@@ -3,27 +3,21 @@
 <h1 align="center"><img src="media/mark.svg" alt="" width="30" height="30"> DrillSpark Viewer</h1>
 
 <p align="center">
-  <strong>いつものAIと、業務フローをつくる。</strong><br>
-  仕事の流れを伝えて、図で確認。気づいたことをAIと一緒に直せます。
+  <strong>AIエージェントの仕事を可視化する。</strong><br>
+  AIが書き出した手順を図で確認。抜けている工程を加えて、AIに返せます。
 </p>
 
 <p align="center">
-  <strong><a href="AI.md">AIと試す</a></strong> · <a href="https://jackasser.github.io/drillspark-viewer/quote.html">図を編集する</a> · <a href="CONTRIBUTING.md">開発に参加</a>
+  <strong><a href="https://jackasser.github.io/drillspark-viewer/agent-demo.mp4">▶ 27秒で見る</a></strong> · <a href="https://jackasser.github.io/drillspark-viewer/reply-draft.html">図を編集する</a> · <a href="AI.md">AIへの頼み方</a> · <a href="CONTRIBUTING.md">開発に参加</a>
 </p>
 
-<a href="https://jackasser.github.io/drillspark-viewer/quote.html">
-  <picture>
-    <source media="(max-width: 600px)" srcset="media/ai-mobile.png">
-    <source media="(prefers-reduced-motion: reduce)" srcset="media/ai-review.png">
-    <img width="100%" src="media/ai-review.gif" alt="上司の承認後に見積を送る図をAIと作り、差し戻されたら見積作成に戻る矢印を追加する例">
-  </picture>
-</a>
+<a href="https://jackasser.github.io/drillspark-viewer/agent-demo.mp4"><img width="100%" src="media/reply.png" alt="問い合わせ対応の図に、送信前の担当者確認を加える27秒の動画"></a>
 
-## いつものAIに頼んでみる
+## 動画と同じ図で試す
 
-> 見積を作り、上司の承認後に顧客へ送ります。この流れをMermaidのフローチャートにして、`quote.mmd` に保存できるコードだけを返してください。
+[AIが作った手順の例](https://jackasser.github.io/drillspark-viewer/reply-draft.html)では、返信案を作るとすぐに送信します。「お客様に送信」を選んで上の **＋** を押し、「担当者が確認」を追加してみてください。[修正後の図を見る](https://jackasser.github.io/drillspark-viewer/reply.html)
 
-Claude、ChatGPT、Geminiなど、**Mermaidを書けるAI** なら、返ってきたコードを `quote.mmd` に保存して[エディタ](https://jackasser.github.io/drillspark-viewer/)で開けます。図を見て「差し戻されたら？」と気づいたら、同じ会話で修正を頼んでみてください。
+Claude、ChatGPT、Geminiなど、Mermaidを書けるAIに手順を `.mmd` で出してもらえば、自分の業務でも同じように図を編集してAIに返せます。
 
 **Claude CodeやCodex** なら、MCPやCLIで手元のファイルを直接編集し、確認用のHTMLまで作れます。
 

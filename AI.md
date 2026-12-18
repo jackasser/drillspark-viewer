@@ -1,16 +1,36 @@
 <p align="right"><a href="AI.en.md">English</a></p>
 
-# いつものAIと見積承認フローを作る
+# AIの作業手順を図で確認して直す
 
 [トップ](README.md) · [エディタを開く](https://jackasser.github.io/drillspark-viewer/) · [Claude Code・Codexの設定](LOCAL.md)
 
 Claude、ChatGPT、Geminiなど、Mermaid形式で図を書けるAIを使います。AIとの会話はいつものチャットで、図の確認と編集はDrillSpark Viewerで行います。ビューアからAIへの自動送信はありません。
 
+## お客様への返信、送信前に誰が確認する？
+
+まず、いつものAIにこう頼みます。
+
+> まだ送信せず、問い合わせにどう対応するか、作業手順を図にしてください。Mermaid形式で `reply.mmd` に保存してください。
+
+[初稿を開く](https://jackasser.github.io/drillspark-viewer/reply-draft.html)と、返信案を作った次の工程はもう送信です。「お客様に送信」を選び、上の **＋** から「担当者が確認」を追加してみてください。[修正後の図を見る](https://jackasser.github.io/drillspark-viewer/reply.html)
+
+**「Markdown ZIPを保存」** で図を保存し、「私が承認するまで送信しないで」と添えてAIに渡します。図は手順を共有するためのものです。送信を制限するには、エージェントやメール側で承認を設定してください。
+
+[初稿のファイル](walkthrough/reply-draft.mmd) · [修正後のファイル](walkthrough/reply.mmd)
+
+## もう一つの例　見積承認の差し戻し
+
+<picture>
+  <source media="(max-width: 600px)" srcset="media/ai-mobile.png">
+  <source media="(prefers-reduced-motion: reduce)" srcset="media/ai-review.png">
+  <img width="100%" src="media/ai-review.gif" alt="見積作成に戻る経路を追加する例">
+</picture>
+
 **[初稿を開く](https://jackasser.github.io/drillspark-viewer/quote-draft.html)　→　[差し戻しを加えた図を開く](https://jackasser.github.io/drillspark-viewer/quote.html)**
 
 どちらもブラウザで編集できます。元のファイルは [draft.mmd](walkthrough/draft.mmd) と [revised.mmd](walkthrough/revised.mmd) です。
 
-## 1. 仕事の流れを伝える
+### 1. 仕事の流れを伝える
 
 次の依頼文をコピーして、いつものAIに送ります。
 
@@ -24,7 +44,7 @@ flowchart LR で始め、工程のIDは draft、review、send にしてくださ
 
 返ってきた `flowchart LR` から始まる部分をテキストファイルに保存します。ファイル名は `quote.mmd`、文字コードはUTF-8です。[エディタ](https://jackasser.github.io/drillspark-viewer/)の **「ファイルを開く」** で選択します。
 
-## 2. 抜けている分岐を見つける
+### 2. 抜けている分岐を見つける
 
 「上司が承認しなかったら、見積はどこへ戻る？」と考えてみます。初稿に戻り先がなければ、同じ会話でこう頼みます。
 
@@ -36,9 +56,8 @@ flowchart LR で始め、工程のIDは draft、review、send にしてくださ
 
 新しいファイル `quote-v2.mmd` に保存して開きます。「差し戻し」の矢印が **見積を作成** に戻り、承認された見積だけが顧客に届くことを確認します。
 
-![承認なら顧客に送付、差し戻しなら見積作成に戻る図](media/ai-review.png)
 
-## 3. 自分の修正も次の会話に引き継ぐ
+### 3. 自分の修正も次の会話に引き継ぐ
 
 - 図や工程表で時間や備考を直したら、**「Markdown ZIPを保存」** で手元に残します。
 - この例では、ZIPを展開した中の `root.md` が最新の図です。内容を確認してから、必要な部分を次の依頼に添えます。複数階層の図は子フローが別ファイルになります。

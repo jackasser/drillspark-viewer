@@ -3,27 +3,21 @@
 <h1 align="center"><img src="media/mark.svg" alt="" width="30" height="30"> DrillSpark Viewer</h1>
 
 <p align="center">
-  <strong>Build workflows with your AI of choice.</strong><br>
-  Describe the work, review the diagram and ask your AI to fill in the gaps.
+  <strong>See what your AI agent plans to do.</strong><br>
+  Check the steps, add a human review and give the revised plan back to your agent.
 </p>
 
 <p align="center">
-  <strong><a href="AI.en.md">Try it with AI</a></strong> · <a href="https://jackasser.github.io/drillspark-viewer/en/quote.html">Edit the example</a> · <a href="CONTRIBUTING.en.md">Contribute</a>
+  <strong><a href="https://jackasser.github.io/drillspark-viewer/en/reply-draft.html">Edit the example</a></strong> · <a href="AI.en.md">Try the prompts</a> · <a href="CONTRIBUTING.en.md">Contribute</a>
 </p>
 
-<a href="https://jackasser.github.io/drillspark-viewer/en/quote.html">
-  <picture>
-    <source media="(max-width: 600px)" srcset="media/en/ai-mobile.png">
-    <source media="(prefers-reduced-motion: reduce)" srcset="media/en/ai-review.png">
-    <img width="100%" src="media/en/ai-review.gif" alt="A quote goes to a manager for approval. A follow-up request adds a path back to the draft if the manager asks for changes.">
-  </picture>
-</a>
+<a href="https://jackasser.github.io/drillspark-viewer/en/reply-draft.html"><img width="100%" src="media/en/reply.png" alt="A human checks the draft before the agent sends a customer reply."></a>
 
-## Ask your AI for a first draft
+## Try a customer reply
 
-> We draft a quote, get our manager’s approval and send it to the customer. Turn that into a Mermaid flowchart. Return only the code I can save as `quote.mmd`.
+[Open the agent’s draft](https://jackasser.github.io/drillspark-viewer/en/reply-draft.html). It goes straight from **Draft reply** to **Send reply**. Select **Send reply** and use the **+** above it to insert **Human review**. [See the revised plan](https://jackasser.github.io/drillspark-viewer/en/reply.html).
 
-**Claude, ChatGPT, Gemini** or any assistant that writes Mermaid can draft the diagram. Save the code as `quote.mmd` and [open it in the editor](https://jackasser.github.io/drillspark-viewer/en/). What if the manager asks for changes? Ask in the same chat for a path back to the draft.
+Ask Claude, ChatGPT, Gemini or any assistant that writes Mermaid to describe its steps in a `.mmd` file. Open it in the editor, make changes and share the updated file with your assistant.
 
 **Claude Code and Codex** can edit local files through MCP or the CLI and export an HTML file for review.
 
