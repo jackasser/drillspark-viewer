@@ -8,12 +8,21 @@
 </p>
 
 <p align="center">
-  <strong><a href="https://jackasser.github.io/drillspark-viewer/reply.html">3階層の図を試す</a></strong> · <a href="https://jackasser.github.io/drillspark-viewer/levels.mp4">▶ 22秒で見る</a> · <a href="AI.md">AIへの頼み方</a> · <a href="CONTRIBUTING.md">開発に参加</a>
+  <strong><a href="https://jackasser.github.io/drillspark-viewer/reply.html">3階層の図を試す</a></strong> · <a href="https://jackasser.github.io/drillspark-viewer/drill.mp4">▶ 21秒で階層を見る</a> · <a href="AI.md">AIへの頼み方</a> · <a href="CONTRIBUTING.md">開発に参加</a>
 </p>
 
-<a href="https://jackasser.github.io/drillspark-viewer/levels.mp4"><img width="100%" src="media/levels.png" alt="返信案を作る、注文を確認の順に開き、発送状況を確認した時間を8分と記録する動画"></a>
+<p align="center">
+  <a href="https://jackasser.github.io/drillspark-viewer/drill.mp4">
+    <picture>
+      <source media="(prefers-reduced-motion: reduce)" srcset="media/depth.png">
+      <img width="420" src="media/depth.gif" alt="「返信案を作る」の中の「注文を確認」を開くと「発送状況を確認」が見える3階層の図">
+    </picture>
+  </a>
+</p>
 
 ## 返信のどこに時間がかかる？
+
+[図と工程表で作業時間を記録する動画（22秒）](https://jackasser.github.io/drillspark-viewer/levels.mp4)
 
 1. [問い合わせ対応の図](https://jackasser.github.io/drillspark-viewer/reply.html)で、紫の **「返信案を作る」→「注文を確認」** の順に開きます。
 2. **「発送状況を確認」** をダブルクリックして、作業時間を3分から8分に変更。「反映する」を押すと、工程表にも8分と表示されます。

@@ -37,9 +37,9 @@ export function renderOutline(project, current, title, select) {
       if (page.parent) byId('crumbs').append(icon('chevron'));
       byId('crumbs').append(button(page, current === page, page.parent ? null : 'home'));
     }
-    byId('crumbs').scrollLeft = byId('crumbs').scrollWidth;
     byId('back').disabled = !current.parent;
     byId('level').textContent = t('level', path.length);
+    byId('crumbs').scrollLeft = byId('crumbs').scrollWidth;
     byId('hint').hidden = !current.children.length;
     byId('tree').querySelector('[aria-current]')?.removeAttribute('aria-current');
     const active = byId('tree').querySelector('[data-page="' + current.id + '"]');
@@ -47,7 +47,7 @@ export function renderOutline(project, current, title, select) {
     if (!byId('sidebar').inert) active.scrollIntoView({ block: 'nearest' });
     const label = current.label || t('root');
     document.title = label + ' · ' + title + ' — DrillSpark Viewer';
-    byId('announce').textContent = label;
+    byId('announce').textContent = t('level', path.length) + ' · ' + label;
   }
 
   function rebuild() {

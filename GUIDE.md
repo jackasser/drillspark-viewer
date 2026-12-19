@@ -2,6 +2,10 @@
 
 # DrillSpark Viewer 操作ガイド
 
+[3階層を行き来する様子を見る（21秒）](https://jackasser.github.io/drillspark-viewer/drill.mp4)
+
+紫の工程を選ぶと、そこから次の階層の図が広がります。戻ると、図は元の工程に収まります。図の上の経路で現在の階層を確認できます。端末で視差効果を減らす設定を有効にすると、動きを省略します。
+
 [トップ](README.md) · [エディタを開く](https://jackasser.github.io/drillspark-viewer/) · [動画を再生](https://jackasser.github.io/drillspark-viewer/demo.mp4)（日本語字幕・音声なし） · [受注サンプルのZIP](https://github.com/jackasser/drillspark-viewer/releases/latest/download/sample.zip) · [AIと作る](AI.md)
 
 登録やAPIキーは不要です。ファイルの処理はブラウザ内で行います。言語ボタンで操作画面を切り替えても、入力済みの工程名や備考は変わりません。

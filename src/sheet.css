@@ -131,7 +131,7 @@ dialog input,dialog select { height:40px; padding:0 10px; border:1px solid var(-
   .trail { padding:0 10px }
   #modes { margin-left:2px }
   #modes button { padding-inline:9px }
-  #level { display:none }
+  #level { font-size:11px; padding:3px 4px }
 }
 @media (max-width:620px) {
   #modes .icon { display:none }
@@ -150,4 +150,10 @@ dialog input,dialog select { height:40px; padding:0 10px; border:1px solid var(-
   .brand strong { font-size:15px }
   #language { padding-inline:2px }
   .actions { gap:2px }
+}
+#level { display:inline-flex; align-items:center; white-space:nowrap; flex:none; color:var(--strong); background:#e7eaff }
+#crumbs { min-width:0 }
+@media (max-width:420px) {
+  .trail { gap:2px }
+  #level { font-size:10px; padding:3px }
 }

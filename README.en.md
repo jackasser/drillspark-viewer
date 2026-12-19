@@ -8,12 +8,21 @@
 </p>
 
 <p align="center">
-  <strong><a href="https://jackasser.github.io/drillspark-viewer/en/reply.html">Try three levels</a></strong> · <a href="https://jackasser.github.io/drillspark-viewer/en/levels.mp4">Watch the 22s demo</a> · <a href="AI.en.md">AI prompts</a> · <a href="CONTRIBUTING.en.md">Contribute</a>
+  <strong><a href="https://jackasser.github.io/drillspark-viewer/en/reply.html">Try three levels</a></strong> · <a href="https://jackasser.github.io/drillspark-viewer/en/drill.mp4">Watch the 21s drill-down demo</a> · <a href="AI.en.md">AI prompts</a> · <a href="CONTRIBUTING.en.md">Contribute</a>
 </p>
 
-<a href="https://jackasser.github.io/drillspark-viewer/en/levels.mp4"><img width="100%" src="media/en/levels.png" alt="Follow Draft reply to Check order, then record 8 minutes for Check shipping."></a>
+<p align="center">
+  <a href="https://jackasser.github.io/drillspark-viewer/en/drill.mp4">
+    <picture>
+      <source media="(prefers-reduced-motion: reduce)" srcset="media/en/depth.png">
+      <img width="420" src="media/en/depth.gif" alt="Draft reply contains Check order, which contains Check shipping.">
+    </picture>
+  </a>
+</p>
 
 ## Where does the time go?
+
+[Record time in the diagram and table (22s)](https://jackasser.github.io/drillspark-viewer/en/levels.mp4)
 
 1. [Open the customer reply workflow](https://jackasser.github.io/drillspark-viewer/en/reply.html) and select **Draft reply**, then **Check order**.
 2. Double-click **Check shipping**, change the time from 3 to 8 minutes and apply the change. The same value appears in the table.
@@ -44,6 +53,6 @@ A short report about a confusing step helps. [Tell us where you got stuck](https
 
 ## Resources
 
-- [Download the offline editor](https://github.com/jackasser/drillspark-viewer/releases/download/v0.8.0/DrillSpark-Viewer-en.html) · [Releases](https://github.com/jackasser/drillspark-viewer/releases) · [DrillSpark](https://drillspark.io/en)
+- [Download the offline editor](https://github.com/jackasser/drillspark-viewer/releases/latest/download/DrillSpark-Viewer-en.html) · [Releases](https://github.com/jackasser/drillspark-viewer/releases) · [DrillSpark](https://drillspark.io/en)
 
 [Apache 2.0](LICENSE) · [Third-party notices](NOTICE)

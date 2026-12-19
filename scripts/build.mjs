@@ -97,7 +97,7 @@ for (const lang of ['ja', 'en']) {
 
 // Only ship the public documentation assets. Keep local drafts out of the source archive.
 const illustrations = [
-  'levels.png', 'reply.png', 'tour.gif', 'tour-mobile.gif', 'ai-review.gif', 'ai-review.png', 'ai-mobile.png',
+  'depth.png', 'depth.gif', 'levels.png', 'reply.png', 'tour.gif', 'tour-mobile.gif', 'ai-review.gif', 'ai-review.png', 'ai-mobile.png',
   'banner-light.png', 'demo-cover.png', 'local-workflow.png', 'mobile-diagram.png', 'mobile-table.png',
   'approval-export.png', 'inserted-step.png', 'edit-note.png', 'subflow.png', 'confirm-removal.png',
   'paste-and-insert.gif', 'work-details.gif', 'drill-down.gif', 'delete-and-undo.gif',
@@ -114,7 +114,7 @@ const sources = ['LICENSE', 'NOTICE', 'README.md', 'README.en.md', 'GUIDE.md', '
   'LOCAL.md', 'bin/drillspark.mjs', 'local/storage.mjs', 'local/flows.mjs', 'local/schema.mjs', 'local/mcp.mjs',
   'scripts/setup.mjs', 'test/local.test.mjs', 'test/local-browser.mjs',
   '.agents/skills/drillspark-local/SKILL.md', '.claude/skills/drillspark-local/SKILL.md',
-  'src/index.html', 'src/main.js', 'src/i18n.js', 'src/style.css', 'src/diagram.js', 'src/project.js',
+  'src/index.html', 'src/main.js', 'src/drill.js', 'src/i18n.js', 'src/style.css', 'src/diagram.js', 'src/project.js',
   'src/sheet.css', 'src/sheet.js', 'src/edit.js', 'src/files.js', 'src/groups.js', 'test/edit.test.mjs', 'test/table-browser.mjs',
   'src/fields.js', 'src/canvas.js', 'scripts/build.mjs', 'test/project.test.mjs', 'test/browser.mjs',
   'src/outline.js', 'src/direct.js', 'src/images.js', 'src/drafts.js', 'src/tools.css', 'test/tools-browser.mjs',

@@ -2,7 +2,11 @@
 
 # DrillSpark Viewer guide
 
-[Home](README.en.md) · [Open the editor](https://jackasser.github.io/drillspark-viewer/en/) · [Watch the silent demo with English captions](https://jackasser.github.io/drillspark-viewer/en/demo.mp4) · [Sample ZIP](https://github.com/jackasser/drillspark-viewer/releases/download/v0.8.0/sample-en.zip) · [Build with AI](AI.en.md)
+[Watch the three-level walkthrough (21s)](https://jackasser.github.io/drillspark-viewer/en/drill.mp4)
+
+Select a purple step to open its subflow. Go back to see the subflow fold into that step. The path above the diagram shows your current level. Turn on reduced motion on your device to skip the animation.
+
+[Home](README.en.md) · [Open the editor](https://jackasser.github.io/drillspark-viewer/en/) · [Watch the silent demo with English captions](https://jackasser.github.io/drillspark-viewer/en/demo.mp4) · [Sample ZIP](https://github.com/jackasser/drillspark-viewer/releases/latest/download/sample-en.zip) · [Build with AI](AI.en.md)
 
 Edit a flowchart in your browser without an account, server or API key. Switching the interface language preserves your own labels and notes.
 
@@ -39,7 +43,7 @@ Choose **Save as HTML** to keep all your edits. Open the newly downloaded file n
 
 ![The order workflow with a three-way price decision, step table and flow tree](media/en/preview.png)
 
-1. Open the [sample](https://jackasser.github.io/drillspark-viewer/en/) or the [offline editor](https://github.com/jackasser/drillspark-viewer/releases/download/v0.8.0/DrillSpark-Viewer-en.html). Choose **Table**, **Split** or **Diagram** on desktop, or toggle between the two views on mobile.
+1. Open the [sample](https://jackasser.github.io/drillspark-viewer/en/) or the [offline editor](https://github.com/jackasser/drillspark-viewer/releases/latest/download/DrillSpark-Viewer-en.html). Choose **Table**, **Split** or **Diagram** on desktop, or toggle between the two views on mobile.
 2. Rename **Draft quote** and watch the diagram and flow tree update. Use **Next step** on **Rate type** to edit branches and conditions.
 3. Open a purple step to edit a subflow or create a new subflow using the button at the end of a row.
 4. Paste one column of step names or add a second column for departments. Pasting overwrites rows downward from the active cell. Extra rows are appended. The previous last step connects to new rows if it had no outgoing links.

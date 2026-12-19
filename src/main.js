@@ -1,3 +1,4 @@
+import { prepareDrill, stopDrill } from './drill.js';
 import { renderOutline } from './outline.js';
 import { setupDirect, readyForEdits } from './direct.js';
 import { setupRemoval } from './removal.js';
@@ -41,6 +42,7 @@ function save(html) {
 }
 
 function preparing() {
+  stopDrill();
   byId('graph').inert = true;
   byId('export-image').disabled = true;
   readyForEdits(null);
@@ -152,6 +154,7 @@ async function transition(getProject, id, focus = true, fromDraft = false) {
     const target = next.pages.get(id);
     const svg = await draw(target, navigate);
     const changed = next !== project;
+    const animate = !changed && prepareDrill(next.pages, current, target);
     project = next;
     current = target;
     if (changed) {
@@ -164,6 +167,7 @@ async function transition(getProject, id, focus = true, fromDraft = false) {
     controls();
     refresh();
     paint(svg);
+    if (animate) animate();
     if (focus) byId('canvas').focus({ preventScroll: true });
     return true;
   } catch (err) {
