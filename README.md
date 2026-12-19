@@ -8,11 +8,11 @@
 </p>
 
 <p align="center">
-  <strong><a href="https://jackasser.github.io/drillspark-viewer/reply.html">3階層の図を試す</a></strong> · <a href="https://jackasser.github.io/drillspark-viewer/time.mp4">▶ AIとの作成例と時間集計を見る（29秒）</a> · <a href="AI.md">AIへの頼み方</a> · <a href="CONTRIBUTING.md">開発に参加</a>
+  <strong><a href="https://jackasser.github.io/drillspark-viewer/reply.html">3階層の図を試す</a></strong> · <a href="https://jackasser.github.io/drillspark-viewer/chat.mp4">▶ AIに「12分の内訳は？」と聞いてみる（28秒）</a> · <a href="AI.md">AIへの頼み方</a> · <a href="CONTRIBUTING.md">開発に参加</a>
 </p>
 
 <p align="center">
-  <a href="https://jackasser.github.io/drillspark-viewer/time.mp4">
+  <a href="https://jackasser.github.io/drillspark-viewer/chat.mp4">
     <picture>
       <source media="(prefers-reduced-motion: reduce)" srcset="media/depth.png">
       <img width="420" src="media/depth.gif" alt="「返信案を作る」の中の「注文を確認」を開くと「発送状況を確認」が見える3階層の図">
