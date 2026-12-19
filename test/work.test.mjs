@@ -1,4 +1,5 @@
 import { test } from 'node:test';
+import { recordedMinutes } from '../src/work.js';
 import assert from 'node:assert/strict';
 import { readProject, archiveProject } from '../src/project.js';
 import { blankPages, change, tableFor, displayCode, History } from '../src/edit.js';
@@ -6,6 +7,19 @@ import { unzipSync, strFromU8 } from 'fflate';
 
 const file = (code, name = 'root.mmd') => [name, new TextEncoder().encode(code)];
 const load = code => readProject([file(code)]);
+test('recorded minutes prefer nested details including zero, falling back only when blank', () => {
+  const pages = readProject([file('flowchart TD\n a --> b\n %% duration[a]: 30\n %% duration[b]: 2'),
+    file('flowchart TD\n c --> d', 'a.mmd'), file('flowchart TD\n e --> f', 'c.mmd')]);
+  const sum = id => recordedMinutes(pages, pages.get(id));
+  assert.equal(sum('a'), null);
+  assert.equal(sum('root'), 32);
+  pages.get('c').work.set('e', {duration: 0});
+  assert.equal(sum('root'), 2);
+  pages.get('c').work.set('f', {duration: 3.5});
+  pages.get('a').work.set('d', {duration: 1});
+  assert.equal(sum('a'), 4.5);
+  assert.equal(sum('root'), 6.5);
+});
 const zipRoundtrip = p => readProject([['flow.zip', archiveProject(p)]]);
 const get = (p, id) => p.get('root').work.get(id);
 const update = (p, id, work) => change(p, 'root', {kind:'work', id, work}).pages;

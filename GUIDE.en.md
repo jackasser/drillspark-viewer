@@ -10,6 +10,10 @@ Select a purple step to open its subflow. Go back to see the subflow fold into t
 
 Edit a flowchart in your browser without an account, server or API key. Switching the interface language preserves your own labels and notes.
 
+## How time is added up
+
+The diagram and table show the sum of recorded minutes in the current flow and its subflows. When any subtask has a time, even zero, its breakdown replaces the parent time. Blank entries are skipped. Each step on every branch counts once. This is a sum of recorded work, not an elapsed timer.
+
 ## Open a diagram from your AI
 
 Drop the `.mmd` file from the [quote approval walkthrough](AI.en.md) into the editor. Check each branch and return path, then add time estimates or notes. To edit files directly, [set up Claude Code or Codex](LOCAL.en.md).

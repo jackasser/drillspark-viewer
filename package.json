@@ -1,6 +1,6 @@
 {
   "name": "drillspark-viewer",
-  "version": "0.9.0",
+  "version": "0.10.0",
   "private": true,
   "description": "Build workflows with your AI of choice and edit Mermaid flowcharts offline with a browser, CLI or MCP",
   "license": "Apache-2.0",

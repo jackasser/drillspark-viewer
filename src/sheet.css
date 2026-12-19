@@ -152,6 +152,7 @@ dialog input,dialog select { height:40px; padding:0 10px; border:1px solid var(-
   .actions { gap:2px }
 }
 #level { display:inline-flex; align-items:center; white-space:nowrap; flex:none; color:var(--strong); background:#e7eaff }
+#time-total { background:#e5f8f1; color:#075b49; text-align:center; font-size:13px; font-weight:700; padding:5px 4px; font-variant-numeric:tabular-nums }
 #crumbs { min-width:0 }
 @media (max-width:420px) {
   .trail { gap:2px }

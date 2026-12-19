@@ -1,5 +1,6 @@
 import { t } from './i18n.js';
 import { icon } from './diagram.js';
+import { recordedMinutes } from './work.js';
 
 const byId = id => document.getElementById(id);
 export function renderOutline(project, current, title, select) {
@@ -39,6 +40,11 @@ export function renderOutline(project, current, title, select) {
     }
     byId('back').disabled = !current.parent;
     byId('level').textContent = t('level', path.length);
+    const total = recordedMinutes(project.pages, current);
+    const display = byId('time-total');
+    display.hidden = total === null;
+    display.textContent = total === null ? '' : t('timeTotal', Number(total.toPrecision(15)));
+    display.title = t('timeRule');
     byId('crumbs').scrollLeft = byId('crumbs').scrollWidth;
     byId('hint').hidden = !current.children.length;
     byId('tree').querySelector('[aria-current]')?.removeAttribute('aria-current');

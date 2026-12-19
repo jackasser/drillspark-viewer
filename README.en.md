@@ -3,16 +3,16 @@
 <h1 align="center"><img src="media/mark.svg" alt="" width="30" height="30"> DrillSpark Viewer</h1>
 
 <p align="center">
-  <strong>Explore your AI agent’s workflow, one step at a time.</strong><br>
-  Open a step to see its subtasks. Record time in the diagram or table.
+  <strong>Build workflows with Claude Code or Codex. See where the time goes.</strong><br>
+  Open a step to see its subtasks. The viewer adds up recorded minutes across levels.
 </p>
 
 <p align="center">
-  <strong><a href="https://jackasser.github.io/drillspark-viewer/en/reply.html">Try three levels</a></strong> · <a href="https://jackasser.github.io/drillspark-viewer/en/drill.mp4">Watch the 21s drill-down demo</a> · <a href="AI.en.md">AI prompts</a> · <a href="CONTRIBUTING.en.md">Contribute</a>
+  <strong><a href="https://jackasser.github.io/drillspark-viewer/en/reply.html">Try three levels</a></strong> · <a href="https://jackasser.github.io/drillspark-viewer/en/time.mp4">Watch the 29s walkthrough</a> · <a href="AI.en.md">AI prompts</a> · <a href="CONTRIBUTING.en.md">Contribute</a>
 </p>
 
 <p align="center">
-  <a href="https://jackasser.github.io/drillspark-viewer/en/drill.mp4">
+  <a href="https://jackasser.github.io/drillspark-viewer/en/time.mp4">
     <picture>
       <source media="(prefers-reduced-motion: reduce)" srcset="media/en/depth.png">
       <img width="420" src="media/en/depth.gif" alt="Draft reply contains Check order, which contains Check shipping.">
@@ -26,7 +26,8 @@
 
 1. [Open the customer reply workflow](https://jackasser.github.io/drillspark-viewer/en/reply.html) and select **Draft reply**, then **Check order**.
 2. Double-click **Check shipping**, change the time from 3 to 8 minutes and apply the change. The same value appears in the table.
-3. Choose **Save as HTML** to keep all three levels and your edits in one file.
+3. **Check order** now totals **10 min**. Go back to **Draft reply** to see the total change from **12 to 17 min**.
+4. Choose **Save as HTML** to keep all three levels and your edits in one file.
 
 [Download the three-level example](https://jackasser.github.io/drillspark-viewer/en/reply.zip) · [Try adding a human review](https://jackasser.github.io/drillspark-viewer/en/reply-draft.html)
 

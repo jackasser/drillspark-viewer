@@ -7,6 +7,18 @@ export class ImportError extends Error {
 
 export const emptyWork = Object.freeze({ duration: null, cost: null, note: '' });
 
+// Count each recorded step once. A subflow with any recorded time replaces its parent estimate.
+export function recordedMinutes(pages, page) {
+  const children = new Set(page.children.map(child => child.id));
+  let sum = null;
+  for (const { id } of page.items) {
+    const nested = children.has(id) ? recordedMinutes(pages, pages.get(id)) : null;
+    const minutes = nested ?? page.work.get(id)?.duration;
+    if (minutes != null) sum = (sum ?? 0) + minutes;
+  }
+  return sum;
+}
+
 // A group may contain nonconsecutive rows. Only keep known step IDs, never
 // arbitrary comment content, when restoring the table's original order.
 export function rowOrder(source) {

@@ -3,16 +3,16 @@
 <h1 align="center"><img src="media/mark.svg" alt="" width="30" height="30"> DrillSpark Viewer</h1>
 
 <p align="center">
-  <strong>AIの仕事を、全体の流れから一つひとつの作業まで。</strong><br>
-  工程を開くと、詳しい手順が見えます。作業時間は図でも工程表でも記録できます。
+  <strong>Claude CodeやCodexと業務フローを作り、作業時間を集計。</strong><br>
+  返信案の作成に12分。そのうち、注文の確認に5分。工程を開くと、時間の内訳までわかります。
 </p>
 
 <p align="center">
-  <strong><a href="https://jackasser.github.io/drillspark-viewer/reply.html">3階層の図を試す</a></strong> · <a href="https://jackasser.github.io/drillspark-viewer/drill.mp4">▶ 21秒で階層を見る</a> · <a href="AI.md">AIへの頼み方</a> · <a href="CONTRIBUTING.md">開発に参加</a>
+  <strong><a href="https://jackasser.github.io/drillspark-viewer/reply.html">3階層の図を試す</a></strong> · <a href="https://jackasser.github.io/drillspark-viewer/time.mp4">▶ AIとの作成例と時間集計を見る（29秒）</a> · <a href="AI.md">AIへの頼み方</a> · <a href="CONTRIBUTING.md">開発に参加</a>
 </p>
 
 <p align="center">
-  <a href="https://jackasser.github.io/drillspark-viewer/drill.mp4">
+  <a href="https://jackasser.github.io/drillspark-viewer/time.mp4">
     <picture>
       <source media="(prefers-reduced-motion: reduce)" srcset="media/depth.png">
       <img width="420" src="media/depth.gif" alt="「返信案を作る」の中の「注文を確認」を開くと「発送状況を確認」が見える3階層の図">
@@ -26,7 +26,8 @@
 
 1. [問い合わせ対応の図](https://jackasser.github.io/drillspark-viewer/reply.html)で、紫の **「返信案を作る」→「注文を確認」** の順に開きます。
 2. **「発送状況を確認」** をダブルクリックして、作業時間を3分から8分に変更。「反映する」を押すと、工程表にも8分と表示されます。
-3. **「HTMLで保存」** を押すと、3階層の図と記録した時間をまとめて持ち帰れます。
+3. 「注文を確認」の合計が **5分から10分** に変わります。ひとつ戻ると「返信案を作る」も **12分から17分** に更新されています。
+4. **「HTMLで保存」** を押すと、3階層の図と記録した時間をまとめて持ち帰れます。
 
 [3階層のサンプルをダウンロード](https://jackasser.github.io/drillspark-viewer/reply.zip) · [送信前に人の確認を加える動画（27秒）](https://jackasser.github.io/drillspark-viewer/agent-demo.mp4)
 

@@ -15,6 +15,8 @@ const strings = {
     'Select a step and use the trash button, Delete or Backspace to review its removal. You can also right-click a step or use Edit. Keep at least one step in each flow.'
   ],
   properties: ['工程情報', 'Step details'], wide: ['表のみ', 'Table'],
+  timeTotal: ['この図と子工程の記録時間　合計 {n}分', 'Recorded time including subflows · {n} min'],
+  timeRule: ['子工程に時間があれば親の時間を除きます。分岐は全工程を各1回集計します。', 'Recorded subtasks replace parent time. Each step across all branches counts once.'],
   duration: ['作業時間（分）', 'Time (min)'], cost: ['コスト / 回', 'Cost per run'], note: ['備考', 'Notes'],
   minutes: ['{n}分', '{n} min'], costValue: ['費用 {n}', 'Cost {n}'],
   noNote: ['備考を入力', 'Add a note'],
